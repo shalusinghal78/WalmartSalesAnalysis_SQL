@@ -173,4 +173,5 @@ CREATE TABLE IF NOT EXISTS W_sales(
 ```
 ## Contact 
 
-#### If you have any doubt feel free to email me or hit me up on [LinkedIn](https://www.linkedin.com/in/bhoomikamittal48/)
+#### If you have any doubt feel free to email me or hit me up on [LinkedIn](www.linkedin.com/in/shalu
+singhal-47a0781a7)
